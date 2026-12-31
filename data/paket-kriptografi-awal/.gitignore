@@ -1,0 +1,16 @@
+# Abaikan gambar stego hasil uji, jangan masuk ke repo.
+*_stego.bmp
+*_stego.BMP
+data/*_stego.bmp
+
+# Cache dan berkas hasil kompilasi Python.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Berkas lingkungan, apabila ada.
+.env
+
+# Berkas hasil uji dan pengukuran, dicatat di laporan bukan di repo.
+hasil-uji/
+*.log
