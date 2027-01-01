@@ -14,8 +14,8 @@ tidak bisa membukanya tanpa kunci.
 | Anggota | Bagian | Modul |
 | --- | --- | --- |
 | M. Jottie Ramadhan Putu Sigit (A11.2024.16048) | AES manual | `aes.py` |
-| Najwa Handaria Suparna\n\n(A11.2024.16039) | BMP dan LSB | `bmp.py`, `stego.py` |
-| Yola Enova Sabilla\n\n(A11.2024.16049) | GUI, pengukuran, dan pengujian akhir | `main.py`, `metrics.py` |
+| Najwa Handaria Suparna (A11.2024.16039) | BMP dan LSB | `bmp.py`, `stego.py` |
+| Yola Enova Sabilla (A11.2024.16049) | GUI, pengukuran, dan pengujian akhir | `main.py`, `metrics.py` |
 
 ## Cara kerja
 
